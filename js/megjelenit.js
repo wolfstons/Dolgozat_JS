@@ -3,9 +3,7 @@ export function megjelenit(adatok) {
   const ulELEM = document.getElementById("ul");
   ulELEM.innerHTML=""
 
-  console.log(adatok);
   adatok.forEach((elem) => {
-    console.log(adatok);
  ulELEM.innerHTML += "<li>"
     ulELEM.innerHTML += `
         <span>${elem.nev}</span>
